@@ -3,6 +3,17 @@
   "version": "1.0.9",
   "description": "A minimal DOM-first reactive UI library",
   "main": "dist/jsRibbon.js",
+  "files": [
+    "dist",
+    "src"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/raheelshan/jsRibbon.git"
+  },
+  "bugs": {
+    "url": "https://github.com/raheelshan/jsRibbon/issues"
+  },
   "scripts": {
     "build": "terser src/jsRibbon.js -o dist/jsRibbon.min.js -c -m",
     "test": "node tests/run.js"
