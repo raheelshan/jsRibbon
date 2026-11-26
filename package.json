@@ -27,7 +27,7 @@
   ],
   "author": "Raheel Shan",
   "license": "MIT",
-  "homepage": "https://jsribbon.raheelshan.com/",
+  "homepage": "https://jsribbon.com/",
   "devDependencies": {
     "terser": "^5.46.0"
   }

@@ -23,7 +23,7 @@ jsRibbon treats your existing HTML as the template and the initial state source.
 
 Full documentation is available here:
 
-👉 https://jsribbon.raheelshan.com/
+👉 https://jsribbon.com/
 
 ---
 
@@ -88,7 +88,7 @@ jsRibbon intentionally does not ship a bespoke AJAX form helper — pair it with
 [HTMX](https://htmx.org/) for AJAX form submission. Any HTML HTMX injects is
 auto-hydrated by jsRibbon's MutationObserver, no extra wiring needed.
 
-See full binding reference in the [documentation](https://jsribbon.raheelshan.com/).
+See full binding reference in the [documentation](https://jsribbon.com/).
 
 ## Lifecycle hooks
 

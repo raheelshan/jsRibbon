@@ -41,7 +41,7 @@ dist/jsRibbon.min.js  — terser output, tracked in git, referenced by the jsDel
 examples/*.html       — demo pages; `npm test` also loads each one and fails on uncaught errors
 tests/*.test.html     — assertion pages, each writes PASS/FAIL lines into <pre id="out">
 tests/run.js          — `npm test` runner (headless Chrome, no dependencies)
-README.md             — quickstart, points to https://jsribbon.raheelshan.com/ for full docs
+README.md             — quickstart, points to https://jsribbon.com/ for full docs
 ```
 
 Build: `npm run build` → runs `terser src/jsRibbon.js -o dist/jsRibbon.min.js -c -m`.
